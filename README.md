@@ -104,5 +104,3 @@ See `LICENSE`.
 
 ---
 
-*MyOS is built and maintained by [Rick Armbruster](https://github.com/Rick-laboratory).
-Inquiries welcome.*
